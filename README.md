@@ -1,5 +1,7 @@
 # Gestionnaire de tâches en Python
 
+Auteur : MOKRANI Ali
+
 ## Contexte
 Projet réalisé dans le cadre du TP « Utiliser GitHub pour gérer et suivre un projet informatique » (Culture Numérique 3, EPF). Le développement a été suivi avec Git et GitHub, étape par étape.
 
